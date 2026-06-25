@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #121212;
+  color: white;
+}
+
+.navbar {
+  background: #1f1f1f;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  color: orange;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+}
+
+.hero h1 {
+  color: orange;
+}
+
+.menu-title {
+  text-align: center;
+  margin: 20px;
+  color: orange;
+}
+
+.food-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.food-card {
+  background: #1f1f1f;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.food-card:hover {
+  transform: scale(1.03);
+}
+
+.food-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.food-card h3 {
+  padding: 10px;
+  color: white;
+}
+
+.price {
+  color: orange;
+  padding: 0 10px;
+}
+
+.food-card button,
+.details button {
+  margin: 10px;
+  padding: 10px;
+  background: orange;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.details {
+  text-align: center;
+  margin-top: 100px;
+}
